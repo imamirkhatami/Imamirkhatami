@@ -38,7 +38,7 @@ To become a skilled software developer by continuously learning, building projec
 
 📫 Connect With Me
 
-- LinkedIn: "My LinkedIn Profile" (YOUR_LINKEDIN_URL)
+- LinkedIn: "My LinkedIn Profile" https://www.linkedin.com/in/amir-mohammad-khatami-014990419
 
 ---
 
